@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Alfian Dafari</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0d1222; /* Fallback: deep navy */
+            background-image: linear-gradient(to bottom right, #0d1222, #1a2034);
+            background-attachment: fixed;
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #6EE7B7, #3B82F6); /* Emerald to Blue */
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.06); /* Slightly less opaque */
+            -webkit-backdrop-filter: blur(15px); /* More blur */
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.15); /* Slightly more prominent border */
+            border-radius: 1.5rem; /* rounded-2xl for more curve */
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2), inset 0 0 8px rgba(255, 255, 255, 0.02); /* Added inner shadow */
+        }
+        .glass-card:hover {
+            transform: translateY(-8px) scale(1.01); /* More lift and slight scale */
+            border-color: #0d9488; /* teal-600, a bit deeper than sky-400 */
+            box-shadow: 0 12px 20px rgba(13, 148, 136, 0.3), 0 0 30px rgba(13, 148, 136, 0.15), inset 0 0 10px rgba(255, 255, 255, 0.05); /* Enhanced glow with teal */
+        }
+        .stagger-in {
+            opacity: 0;
+            transform: translateY(25px); /* Slightly more movement */
+            animation: fadeIn 0.7s ease-out forwards; /* Slightly longer duration */
+            animation-delay: var(--delay, 0s);
+        }
+        @keyframes fadeIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-100 antialiased">
+
+    <div id="app-container" class="container mx-auto max-w-4xl p-4 sm:p-8">
+        <!-- Konten akan dirender oleh JavaScript di sini -->
+        <p class="text-center text-lg mt-20 text-gray-400">Memuat portofolio...</p>
+    </div>
+
+    <footer class="text-center p-8 mt-10 text-gray-500 text-sm">
+        Dibuat dengan ❤️ untuk Alfian Dafari &copy; 2024
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

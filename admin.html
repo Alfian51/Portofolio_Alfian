@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Edit Portofolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        .form-input {
+            background-color: #374151;
+            border: 1px solid #4b5563;
+            color: white;
+            padding: 0.5rem 0.75rem;
+            border-radius: 0.375rem;
+            width: 100%;
+        }
+        .form-textarea {
+            min-height: 100px;
+        }
+        .section-card {
+            background-color: #1f2937;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            border: 1px solid #374151;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-300">
+
+    <div class="container mx-auto max-w-3xl p-4 sm:p-8">
+        <header class="mb-8">
+            <h1 class="text-3xl font-bold text-white">Admin Panel</h1>
+            <p class="text-gray-400">Ubah konten portofolio Anda di sini.</p>
+        </header>
+
+        <!-- Form utama -->
+        <form id="admin-form" class="space-y-8">
+
+            <!-- Data Diri -->
+            <section class="section-card">
+                <h2 class="text-xl font-semibold text-white mb-4">Data Diri</h2>
+                <div class="space-y-4">
+                    <div>
+                        <label for="namaLengkap" class="block mb-1">Nama Lengkap</label>
+                        <input type="text" id="namaLengkap" name="namaLengkap" class="form-input">
+                    </div>
+                    <div>
+                        <label for="tentang" class="block mb-1">Tentang Saya</label>
+                        <textarea id="tentang" name="tentang" class="form-input form-textarea"></textarea>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Hobi, Pendidikan, Kemampuan (Item Dinamis) -->
+            <section class="section-card" id="dynamic-lists">
+                <!-- Konten list dinamis akan dirender oleh admin.js -->
+            </section>
+
+            <!-- Proyek -->
+            <section class="section-card">
+                 <h2 class="text-xl font-semibold text-white mb-4">Proyek</h2>
+                 <div id="proyek-list" class="space-y-4">
+                     <!-- Daftar proyek akan dirender di sini -->
+                 </div>
+                 <button type="button" id="add-proyek" class="mt-4 bg-blue-600 hover:bg-blue-700 text-white text-sm py-1 px-3 rounded-lg">+ Tambah Proyek</button>
+            </section>
+
+            <!-- Kontak -->
+            <section class="section-card">
+                 <h2 class="text-xl font-semibold text-white mb-4">Kontak</h2>
+                 <div id="kontak-list-admin" class="space-y-4">
+                     <!-- Daftar kontak akan dirender di sini -->
+                 </div>
+                 <button type="button" id="add-kontak" class="mt-4 bg-blue-600 hover:bg-blue-700 text-white text-sm py-1 px-3 rounded-lg">+ Tambah Kontak</button>
+            </section>
+
+            <!-- Tombol Aksi -->
+            <footer class="flex justify-end items-center gap-4 pt-4">
+                <a href="/" target="_blank" class="text-gray-400 hover:text-white">Lihat Portofolio</a>
+                <button type="submit" id="save-button" class="bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-6 rounded-lg transition-colors">
+                    Simpan Perubahan
+                </button>
+            </footer>
+
+        </form>
+    </div>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
