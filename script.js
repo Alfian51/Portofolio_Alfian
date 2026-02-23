@@ -46,7 +46,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 ${createSectionTitle('Pendidikan')}
                 <ul class="space-y-4 mt-6">
                     ${data.pendidikan.map(item => `
-                        <li class="glass-card p-4 rounded-xl font-semibold text-gray-100 hover:border-emerald-400">${item.institusi}</li>
+                        <li class="glass-card p-4 rounded-xl font-semibold text-gray-100 hover:border-emerald-400 flex items-center gap-3">
+                            <span class="text-sky-400">${item.icon || ''}</span>
+                            <span>${item.institusi}</span>
+                        </li>
                     `).join('')}
                 </ul>
             </section>
@@ -58,7 +61,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 ${createSectionTitle('Kemampuan')}
                 <div class="flex flex-wrap gap-3 mt-6">
                     ${data.kemampuan.map(item => `
-                        <span class="glass-card text-emerald-400 px-4 py-2 rounded-full text-sm font-medium border border-emerald-600/50 hover:bg-emerald-900/40 transition-colors duration-200 cursor-default">
+                        <span class="glass-card text-gray-100 px-4 py-2 rounded-full text-sm font-medium border border-emerald-600/50 hover:bg-emerald-900/40 transition-colors duration-200 cursor-default">
                             ${item.nama}
                         </span>
                     `).join('')}

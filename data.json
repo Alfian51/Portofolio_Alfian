@@ -2,11 +2,11 @@
   "hobi": [
     {
       "nama": "Bermain Sepak Bola",
-      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"w-6 h-6\"><path d=\"M12.25 2.25a.75.75 0 0 0-1.5 0v2.336a49.16 49.16 0 0 0-5.12 1.033.75.75 0 0 0-.498.81.75.75 0 0 0 .81.498A47.65 47.65 0 0 1 12 6.75a47.65 47.65 0 0 1 5.558.177.75.75 0 0 0 .81-.498.75.75 0 0 0-.498-.81A49.16 49.16 0 0 0 12.25 4.586V2.25Z\"/><path clip-rule=\"evenodd\" d=\"M15.28 9.03a.75.75 0 0 1 .398 1.282A30.203 30.203 0 0 1 12 11.25a30.203 30.203 0 0 1-3.678-.938.75.75 0 1 1 .796-1.372A28.701 28.701 0 0 0 12 10.5a28.7 28.7 0 0 0 3.28-.22.75.75 0 0 1 1.282.398ZM12 12.75a2.25 2.25 0 1 0 0 4.5 2.25 2.25 0 0 0 0-4.5Z\" fill-rule=\"evenodd\"/><path d=\"M13.75 21.75a.75.75 0 0 0 1.5 0V19.55a49.162 49.162 0 0 0 5.12-1.033.75.75 0 0 0 .498-.81.75.75 0 0 0-.81-.498A47.653 47.653 0 0 1 12 17.25a47.653 47.653 0 0 1-7.558-.177.75.75 0 0 0-.81.498.75.75 0 0 0 .498.81A49.161 49.161 0 0 0 8.75 19.55v2.2Z\"/></svg>"
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"w-6 h-6\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M20.25 14.158V18a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 18v-3.842M16.5 7.5a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0ZM18.75 12h.008v.008h-.008V12Zm-12 0h.008v.008h-.008V12Zm4.243 0H12v.008h-.008V12Z\" /></svg>"
     },
     {
       "nama": "Bermain Game",
-      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"w-6 h-6\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M3.75 12h16.5m-16.5 3.75h16.5M3.75 19.5h16.5M5.625 4.5h12.75a1.875 1.875 0 0 1 0 3.75H5.625a1.875 1.875 0 0 1 0-3.75Z\" /></svg>"
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"w-6 h-6\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M20.25 14.158V18a2.25 2.25 0 0 1-2.25 2.25H5.25A2.25 2.25 0 0 1 3 18v-3.842M16.5 7.5a4.5 4.5 0 1 1-9 0 4.5 4.5 0 0 1 9 0ZM18.75 12h.008v.008h-.008V12Zm-12 0h.008v.008h-.008V12Zm4.243 0H12v.008h-.008V12Z\" /></svg>"
     }
   ],
   "kemampuan": [
@@ -16,11 +16,11 @@
     },
     {
       "nama": "Kerja Tim dan Individu",
-      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"w-6 h-6\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m-7.5-2.922A3 3 0 0 1 9 18.72v-2.172a3 3 0 0 0-5.364-2.434M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z\" /></svg>"
+      "icon": ""
     },
     {
       "nama": "Desain UI/UX",
-      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"w-6 h-6\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M9.53 16.122a3 3 0 0 0-5.78 1.128 2.25 2.25 0 0 1-2.4-2.245 4.5 4.5 0 0 0 8.9-2.286A6.687 6.687 0 0 0 12 2.25a6.687 6.687 0 0 0-2.286 4.486A4.5 4.5 0 0 0 8.9 12.75h2.128A2.25 2.25 0 0 1 12 15a2.25 2.25 0 0 1 2.4 2.245 3 3 0 0 0-5.78-1.128Z\" /></svg>"
+      "icon": ""
     }
   ],
   "kontak": [
@@ -40,13 +40,16 @@
   "namaLengkap": "Alfian Dafari",
   "pendidikan": [
     {
-      "institusi": "SD Dukuhan Kerten No 58"
+      "institusi": "SD Dukuhan Kerten No 58",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"w-6 h-6\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M4.26 10.147a60.436 60.436 0 0 0-.491 6.347A48.627 48.627 0 0 1 12 20.904a48.627 48.627 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.57 50.57 0 0 0-2.658-.813A59.905 59.905 0 0 1 12 3.493a59.905 59.905 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5\" /></svg>"
     },
     {
-      "institusi": "SMP 12 Surakarta"
+      "institusi": "SMP 12 Surakarta",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"w-6 h-6\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M4.26 10.147a60.436 60.436 0 0 0-.491 6.347A48.627 48.627 0 0 1 12 20.904a48.627 48.627 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.57 50.57 0 0 0-2.658-.813A59.905 59.905 0 0 1 12 3.493a59.905 59.905 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5\" /></svg>"
     },
     {
-      "institusi": "SMK 2 Surakarta"
+      "institusi": "SMK 2 Surakarta",
+      "icon": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewBox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"w-6 h-6\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M4.26 10.147a60.436 60.436 0 0 0-.491 6.347A48.627 48.627 0 0 1 12 20.904a48.627 48.627 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.57 50.57 0 0 0-2.658-.813A59.905 59.905 0 0 1 12 3.493a59.905 59.905 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5\" /></svg>"
     }
   ],
   "proyek": [
